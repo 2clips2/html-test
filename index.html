@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KIA 클론 사이트</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: "Noto Sans KR", sans-serif;
+        line-height: 1.6;
+        color: #333;
+      }
+      header {
+        background-color: #333;
+        border-bottom: 1px solid #222;
+        padding: 20px 40px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo img {
+        height: 40px;
+      }
+      nav ul {
+        list-style: none;
+        display: flex;
+      }
+      nav ul li {
+        margin-left: 25px;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 500;
+      }
+      nav ul li a:hover {
+        color: #00aaff;
+      }
+      /* 배너 스타일 */
+      .banner {
+        background-color: #222;
+        color: white;
+        padding: 40px 20px;
+      }
+      .banner-content {
+        display: flex;
+        max-width: 1200px;
+        margin: 0 auto;
+        align-items: center;
+        gap: 40px;
+      }
+      .text-area {
+        flex: 1;
+      }
+      .text-area h1 {
+        font-size: 48px;
+        margin-bottom: 15px;
+      }
+      .text-area p {
+        font-size: 18px;
+        margin-bottom: 25px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 25px;
+        background-color: #00aaff;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: background-color 0.3s;
+        font-weight: 600;
+      }
+      .btn:hover {
+        background-color: #008ecc;
+      }
+      .image-area img {
+        max-width: 400px;
+        width: 100%;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      }
+      /* 모델 카드 스타일 */
+      .models {
+        max-width: 1200px;
+        margin: 60px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+      }
+      .model-card {
+        background-color: #f9f9f9;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.2s;
+      }
+      .model-card:hover {
+        transform: translateY(-5px);
+      }
+      .model-card img {
+        width: 100%;
+        display: block;
+      }
+      .model-card .info {
+        padding: 20px;
+      }
+      .model-card .info h3 {
+        margin-bottom: 10px;
+      }
+      .model-card .info a {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 8px 20px;
+        background-color: #333;
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+      }
+      footer {
+        background-color: #222;
+        color: #ccc;
+        padding: 40px 20px;
+        text-align: center;
+        margin-top: 60px;
+      }
+      footer a {
+        color: #ccc;
+        text-decoration: none;
+        margin: 0 10px;
+      }
+      @media (max-width: 768px) {
+        .banner-content {
+          flex-direction: column;
+        }
+        .image-area img {
+          max-width: 100%;
+        }
+        .text-area h1 {
+          font-size: 32px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="nav">
+        <div class="logo">
+          <a href="index.html">
+            <img
+              src="https://i.namu.wiki/i/KRQQRq5id2BeLS3YlK3MqDkrxr9IJBwRdjyO67mzAImQoxyhmNlgmmuKNAS9Y49Xfis6XSVYO1XxhJ9eytjrSb6oMrb3sMpVqkKs2xJrCotVyiKwzGXaOwf8t9VqgPyDqckvw5BcNtAH9qFfPH3TCg.svg"
+              alt="KIA 로고"
+              style="height: 40px"
+            />
+          </a>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#">차량</a></li>
+            <li><a href="#">구매</a></li>
+            <li><a href="#">모빌리티</a></li>
+            <li><a href="#">고객 지원</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner">
+      <div class="banner-content">
+        <div class="text-area">
+          <h1>당신의 새로운 드라이브</h1>
+          <p>기아와 함께 미래를 향해 나아가세요</p>
+          <a href="#" class="btn">자세히 보기</a>
+        </div>
+        <div class="image-area">
+          <img
+            src="https://www.kia.com/content/dam/kwp/kr/ko/vehicles/k9/kv-model-K9-pe-1.png"
+            alt="KIA K9"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- MODELS -->
+    <section class="models">
+      <div class="model-card">
+        <img
+          src="https://www.kia.com/content/dam/kwp/kr/ko/vehicles/k9/kv-model-K9-pe-1.png"
+          alt="KIA K9"
+        />
+        <div class="info">
+          <h3>KIA K9</h3>
+          <a href="#">견적 내기</a>
+        </div>
+      </div>
+      <div class="model-card">
+        <img
+          src="https://www.kia.com/content/dam/kwp/kr/ko/vehicles/carnival/kv-model-carnival.png"
+          alt="KIA Carnival"
+        />
+        <div class="info">
+          <h3>Carnival</h3>
+          <a href="#">견적 내기</a>
+        </div>
+      </div>
+      <div class="model-card">
+        <img
+          src="https://www.kia.com/content/dam/kwp/kr/ko/vehicles/ev6/kv-model-ev6-23my.png"
+          alt="KIA EV6"
+        />
+        <div class="info">
+          <h3>EV6</h3>
+          <a href="#">견적 내기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 Kia Corporation. All Rights Reserved.</p>
+      <p>
+        <a href="#">개인정보 처리방침</a> | <a href="#">이용약관</a> |
+        <a href="#">고객센터</a>
+      </p>
+    </footer>
+  </body>
+</html>
